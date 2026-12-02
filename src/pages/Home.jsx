@@ -155,29 +155,11 @@ export default function Home() {
               </Link>
             </div>
 
-            <div className="grid grid-cols-2 gap-4">
+            <div>
               <img
-                src="https://images.pexels.com/photos/4395554/pexels-photo-4395554.jpeg?auto=compress&cs=tinysrgb&h=600&w=500"
-                alt="Brick production"
-                className="rounded-2xl object-cover h-64 w-full"
-                loading="lazy"
-              />
-              <img
-                src="https://images.pexels.com/photos/15500197/pexels-photo-15500197.jpeg?auto=compress&cs=tinysrgb&h=600&w=500"
-                alt="Stacked bricks"
-                className="rounded-2xl object-cover h-64 w-full mt-8"
-                loading="lazy"
-              />
-              <img
-                src="https://images.pexels.com/photos/10039994/pexels-photo-10039994.jpeg?auto=compress&cs=tinysrgb&h=600&w=500"
-                alt="Heavy machinery"
-                className="rounded-2xl object-cover h-64 w-full"
-                loading="lazy"
-              />
-              <img
-                src="https://images.pexels.com/photos/39328831/pexels-photo-39328831.jpeg?auto=compress&cs=tinysrgb&h=600&w=500"
-                alt="Red bricks"
-                className="rounded-2xl object-cover h-64 w-full mt-8"
+                src="/images/card copy.jpeg"
+                alt="H.N. Craft India product range and contact details"
+                className="rounded-2xl w-full h-auto"
                 loading="lazy"
               />
             </div>
