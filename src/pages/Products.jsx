@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import SectionHeading from '../components/SectionHeading';
 import ProductCard from '../components/ProductCard';
+import VideoShowcase from '../components/VideoShowcase';
 import { products, productCategories } from '../data/products';
 
 export default function Products() {
@@ -73,6 +74,16 @@ export default function Products() {
               <ProductCard key={product.id} product={product} index={index} />
             ))}
           </motion.div>
+        </div>
+      </section>
+
+      {/* Videos */}
+      <section className="py-20 bg-white">
+        <div className="container-page">
+          <VideoShowcase
+            subtitle="Live Demos"
+            title="Watch Our Machines Working"
+          />
         </div>
       </section>
 

@@ -13,6 +13,7 @@ import {
 } from 'react-icons/fa';
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
+import VideoShowcase from '../components/VideoShowcase';
 import ProductCard from '../components/ProductCard';
 import TestimonialCard from '../components/TestimonialCard';
 import { products } from '../data/products';
@@ -164,6 +165,13 @@ export default function Home() {
               />
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Videos */}
+      <section className="py-20 bg-white">
+        <div className="container-page">
+          <VideoShowcase />
         </div>
       </section>
 

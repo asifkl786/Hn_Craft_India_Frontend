@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { FaArrowRight } from 'react-icons/fa';
 import SectionHeading from '../components/SectionHeading';
 import GalleryGrid from '../components/GalleryGrid';
+import VideoShowcase from '../components/VideoShowcase';
 import { galleryItems, galleryCategories } from '../data/gallery';
 
 export default function Gallery() {
@@ -37,6 +38,16 @@ export default function Gallery() {
         <div className="container-page">
           <SectionHeading subtitle="Photo Gallery" title="Our Machines, Factory & Products" />
           <GalleryGrid items={galleryItems} categories={galleryCategories} />
+        </div>
+      </section>
+
+      {/* Videos */}
+      <section className="py-20 bg-slate-50">
+        <div className="container-page">
+          <VideoShowcase
+            subtitle="Video Gallery"
+            title="See Our Machines at Work"
+          />
         </div>
       </section>
 
